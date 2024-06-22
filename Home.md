@@ -1,6 +1,6 @@
 # Building a Scalable Cloud Run Application with Continuous Deployment: Integrating Streamlit Framework and Vertex AI Gemini API
 
-> [Today's Demo](https://gemini-io-ilorin-y3f7wyhhxq-uc.a.run.app/) will remain live 20 minutes after this session. Play with it and tag me with amazing creativity you put in on X(twitter) at **@taiwrash**
+> [Expired Today's Demo](https://gemini-io-ilorin-y3f7wyhhxq-uc.a.run.app/) will remain live 20 minutes after this session. Play with it and tag me with amazing creativity you put in on X(twitter) at **@taiwrash**
 
 >
 
