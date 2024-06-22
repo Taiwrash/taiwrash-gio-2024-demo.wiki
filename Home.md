@@ -1,5 +1,9 @@
 # Building a Scalable Cloud Run Application with Continuous Deployment: Integrating Streamlit Framework and Vertex AI Gemini API
 
+> [Today's Demo](https://gemini-io-ilorin-y3f7wyhhxq-uc.a.run.app/) will remain live 20 minutes after this session. Play with it and tag me with amazing creativity you put in on X(twitter) at **@taiwrash**
+
+>
+
 > [See Intro Slides Here](https://docs.google.com/presentation/d/14YkeVYwnRQF2qcXfwlEBbRiWVDBkBHqCklV5lUcQibE/edit?usp=sharing)
 
 |           |                                                |
@@ -20,6 +24,9 @@ Sample screenshots and video demos of the application are shown below:
 
 > NOTE: **Before you move forward, ensure that you have followed the instructions in [SETUP.md](/SETUP.md).**
 > Additionally, ensure that you have cloned this repository and you are currently in the `taiwrash-gio-2024-demo` folder. This should be your active working directory for the rest of the commands.
+
+
+<img width="1185" alt="Screenshot 2024-06-22 at 10 47 15" src="https://github.com/Taiwrash/taiwrash-gio-2024-demo/assets/49725691/b8313840-2574-4d70-9f57-fc0256564731">
 
 - Use this Command
 ```bash
@@ -92,6 +99,7 @@ To deploy the GEMINI API, Streamlit Application in [Cloud Run](https://cloud.goo
    export GCP_PROJECT='<Your GCP Project Id>'  # Change this
    export GCP_REGION='us-central1'             # If you change this, make sure the region is supported.
    ```
+<img width="1185" alt="Screenshot 2024-06-22 at 10 47 15" src="https://github.com/Taiwrash/taiwrash-gio-2024-demo/assets/49725691/358d1102-d371-4279-b8d8-ede4204eeeaa">
 
 2. Now you can build the Docker image for the application and push it to Artifact Registry. To do this, you will need one environment variable set that will point to the Artifact Registry name. Included in the script below is a command that will create this Artifact Registry repository for you.
 
@@ -105,6 +113,7 @@ To deploy the GEMINI API, Streamlit Application in [Cloud Run](https://cloud.goo
    gcloud artifacts repositories create "$AR_REPO" --location="$GCP_REGION" --repository-format=Docker
    gcloud builds submit --tag "$GCP_REGION-docker.pkg.dev/$GCP_PROJECT/$AR_REPO/$SERVICE_NAME"
    ```
+<img width="1222" alt="Screenshot 2024-06-22 at 11 01 46" src="https://github.com/Taiwrash/taiwrash-gio-2024-demo/assets/49725691/db115a5b-2117-4d50-99ef-62b6bfcf7537">
 
 3. The final step is to deploy the service in Cloud Run with the image that we had built and had pushed to the Artifact Registry in the previous step:
 
@@ -120,6 +129,7 @@ To deploy the GEMINI API, Streamlit Application in [Cloud Run](https://cloud.goo
       --project=$GCP_PROJECT \
       --set-env-vars=GCP_PROJECT=$GCP_PROJECT,GCP_REGION=$GCP_REGION
    ```
+![Uploading Screenshot 2024-06-22 at 11.12.13.png…]()
 
 On successful deployment, you will be provided a URL to the Cloud Run service. You can visit that in the browser to view the Cloud Run application that you just deployed. Choose the functionality that you would like to check out and the application will prompt the Vertex AI Gemini API and display the responses.
 
@@ -173,6 +183,9 @@ Congratulations! You just complete part two of the demo. You have successfully d
 
 2. **Refresh the Cloud Run Service**:
    - Refresh the Cloud Run service page to see the status of the update.
+
+<img width="1204" alt="Screenshot 2024-06-22 at 11 14 48" src="https://github.com/Taiwrash/taiwrash-gio-2024-demo/assets/49725691/ea066382-1cb9-4652-a7e9-29a44f669fe2">
+
 
 #### Congratulations!
 
