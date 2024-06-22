@@ -1,5 +1,7 @@
 # Building a Scalable Cloud Run Application with Continuous Deployment: Integrating Streamlit Framework and Vertex AI Gemini API
 
+> [See Intro Slides Here](https://docs.google.com/presentation/d/14YkeVYwnRQF2qcXfwlEBbRiWVDBkBHqCklV5lUcQibE/edit?usp=sharing)
+
 |           |                                                |
 | --------- | ---------------------------------------------- |
 | Author(s)       |                                        |
