@@ -50,8 +50,8 @@ To run the Streamlit Application locally (on cloud shell), we need to perform th
    In Cloud Shell, execute the following commands:
 
    ```bash
-   GCP_PROJECT='Project ID'
-   GCP_REGION='Region'
+   GCP_PROJECT=<Project ID>
+   GCP_REGION=<Region>
    ```
 
 3. To run the application locally, execute the following command:
@@ -92,6 +92,8 @@ To deploy the GEMINI API, Streamlit Application in [Cloud Run](https://cloud.goo
    ```
 
 2. Now you can build the Docker image for the application and push it to Artifact Registry. To do this, you will need one environment variable set that will point to the Artifact Registry name. Included in the script below is a command that will create this Artifact Registry repository for you.
+
+![image](https://github.com/Taiwrash/taiwrash-gio-2024-demo/assets/49725691/2a8ce747-aba1-4ba8-8803-420db87a609e)
 
    In Cloud Shell, execute the following commands:
 
@@ -185,3 +187,4 @@ You have successfully deployed your application to Cloud Run from a git reposito
 > NOTE: This is an improvement on the project [Lavi Nigam](https://github.com/lavinigam-gcp)
 >
 > Like this work by clicking on the [STAR](https://github.com/Taiwrash/taiwrash-gio-2024-demo) icon at the top right corner of the page. Also, you can follow us on X(twitter) [Rasheed](https://x.xom/taiwrash) to get updates on our latest projects.
+> Subscribe to my [Youtube Channel](https://www.youtube.com/@Taiwrash/streams)
