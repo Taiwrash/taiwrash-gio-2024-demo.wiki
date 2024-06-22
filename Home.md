@@ -121,7 +121,8 @@ On successful deployment, you will be provided a URL to the Cloud Run service. Y
 
 Congratulations! You just complete part two of the demo. You have successfully deployed the Gemini API app application to Cloud Run.
 
-![Congrats, now on cloudrun](image.png)
+![Congrats, now on cloudrun](https://github.com/Taiwrash/taiwrash-gio-2024-demo/assets/49725691/496f6be0-d22e-49c2-b9cd-e3a728959daa)
+
 
 ## PART 3: Continuous Deployment with GitHub Actions
 
@@ -173,7 +174,8 @@ Congratulations! You just complete part two of the demo. You have successfully d
 
 You have successfully deployed your application to Cloud Run from a git repository. Cloud Run automatically scales your container to handle incoming requests and scales down when demand decreases. You only pay for the CPU, Memory, and Networking resources consumed during request handling.
 
-![Finally, you did it](image-1.png)
+![Finally, you did it](https://github.com/Taiwrash/taiwrash-gio-2024-demo/assets/49725691/82356b92-c041-4fef-b281-a1e3f50500e3)
+
 
 ### Conclusion and Resource
 
